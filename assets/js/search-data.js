@@ -44,13 +44,6 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/talks/";
           },
-        },{id: "nav-hiring",
-          title: "Hiring",
-          description: "Four postdoc positions in LLM alignment at Imperial College London.",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/hiring/";
-          },
         },{id: "media-ircai-global-top-100-outstanding-ai-projects-advancing-the-sdgs",
           title: 'IRCAI Global Top 100: Outstanding AI Projects Advancing the SDGs',
           description: "",
@@ -213,9 +206,6 @@ ninja.data = [{
           description: "",
           section: "News",},{id: "news-our-polar-semeval-shared-task-paper-received-the-best-paper-runner-up-award-at-semeval-2026-presented-at-acl-2026-in-san-diego",
           title: '🏆 Our POLAR SemEval Shared Task paper received the Best Paper Runner-Up Award...',
-          description: "",
-          section: "News",},{id: "news-if-you-are-interested-in-llm-alignment-i-will-be-hiring-4-postdocs-at-imperial-college-london-please-reach-out-via-email",
-          title: '📢 If you are interested in LLM alignment, I will be hiring 4...',
           description: "",
           section: "News",},{id: "news-️-i-will-be-visiting-howard-university-usa-as-a-visiting-researcher-from-august-22-to-august-30-2026",
           title: '✈️ I will be visiting Howard University, USA as a visiting researcher from...',
