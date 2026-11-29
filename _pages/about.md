@@ -19,6 +19,7 @@ selected_papers: false
 social: false
 ---
 
+{% comment %} Hiring banner hidden; remove the comment tags to show it again.
 <div class="hiring-banner">
   <span class="hiring-badge">Hiring</span>
   <span class="hiring-text">I am hiring <strong>4 postdocs in LLM alignment</strong> at Imperial College London. <a href="{{ '/hiring/' | relative_url }}">See the areas and how to apply</a>.</span>
@@ -61,6 +62,7 @@ social: false
   font-weight: 600;
 }
 </style>
+{% endcomment %}
 
 I am a Google DeepMind Academic Fellow, [Royal Society Career Development Fellow](https://royalsociety.org/news/2026/09/royal-society-announces-third-cohort-of-career-development-fellowships/) and [AI2050 Fellow](https://ai2050.schmidtsciences.org/fellows/) at Imperial College London. I serve as a Senior Lecturer (Assistant Professor) at the Faculty of Computing, Bayero University, Kano, Nigeria, and as a Visiting Professor at the African Institute of Mathematical Sciences in Cameroon and South Africa, as well as at York St John University.
 

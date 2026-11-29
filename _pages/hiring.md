@@ -3,7 +3,8 @@ layout: page
 permalink: /hiring/
 title: Hiring
 description: Four postdoc positions in LLM alignment at Imperial College London.
-nav: true
+nav: false
+published: false
 nav_order: 9
 ---
 
