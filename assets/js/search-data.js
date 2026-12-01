@@ -37,9 +37,9 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/gallery/";
           },
-        },{id: "nav-talks",
-          title: "Talks",
-          description: "Invited talks, keynotes, and conference presentations.",
+        },{id: "nav-invited-talks",
+          title: "Invited Talks",
+          description: "Keynotes, invited talks, panels and guest lectures.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/talks/";
