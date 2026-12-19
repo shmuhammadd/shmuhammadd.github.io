@@ -12,6 +12,9 @@ Over the years, my research and community contributions have received recognitio
 ---
 
 ## 2026
+- **[Top 40 Under 40 African AI Achievers 2026](https://africanaisummit.org/top-40.html)** – *Ranked #8; Society for AI Advancement*  
+  Selected by a 14-member pan-African jury.
+
 - **[Schmidt Sciences AI2050 Early Career Fellowship](https://ai2050.schmidtsciences.org/fellows/)** – *2026 cohort; the only fellow from Africa*  
   *Afrocentric Alignment: Culturally-Safe Large Language Models for African Languages.*
 
@@ -101,6 +104,7 @@ Over the years, my research and community contributions have received recognitio
 ---
 
 ## Fellowships & Scholarships
+- **2026** – Top 40 Under 40 African AI Achievers, ranked #8, Society for AI Advancement  
 - **2026** – U.S.–Africa Frontiers Fellowship, U.S. National Academy of Sciences (National Academies of Sciences, Engineering, and Medicine)  
 - **2024** – Google DeepMind Academic Fellow, Imperial College London, UK  
 - **2022** – Faculty of Science PhD Scholarship, University of Porto *(€52,000)*  
