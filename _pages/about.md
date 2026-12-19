@@ -303,7 +303,7 @@ I am deeply passionate about diversity and inclusion. To further this cause, I c
 <p class="awards-more"><a href="{{ '/publications/' | relative_url }}">See all publications &rarr;</a></p>
 
 <!-- ============================= -->
-<!-- 🗞️ Media Coverage Section -->
+<!-- Media Coverage Section -->
 <!-- ============================= -->
 <h2 id="media-coverage">Media coverage</h2>
 <p>

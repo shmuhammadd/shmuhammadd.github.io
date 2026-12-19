@@ -7,7 +7,7 @@ categories: [news]
 tags: [Publication, EMNLP]
 ---
 
-🎉 Happy to share that 6 papers have been accepted at **EMNLP 2026** (Budapest)! 5 as Main Conference papers and 1 to Findings of the ACL:
+Happy to share that 6 papers have been accepted at **EMNLP 2026** (Budapest)! 5 as Main Conference papers and 1 to Findings of the ACL:
 
 - **NaijaS2ST: A Multi-Accent Benchmark for Speech-to-Speech Translation in Low-Resource Nigerian Languages** (Main)
 - **AfriScience-MT: Towards Decolonizing Science in Africa through Text Translation** (Main)

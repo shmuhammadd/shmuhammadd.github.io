@@ -7,4 +7,4 @@ categories: [news]
 tags: [Fellowship, Google, ASR, Speech, Africa]
 ---
 
-🎉 My PhD student, Sukairaj Hafiz Imam, has received a **[Google PhD Fellowship](https://research.google/programs-and-events/phd-fellowship/recipients/)** for his work on automatic speech recognition (ASR) for African languages. Congratulations, Sukairaj!
+My PhD student, Sukairaj Hafiz Imam, has received a **[Google PhD Fellowship](https://research.google/programs-and-events/phd-fellowship/recipients/)** for his work on automatic speech recognition (ASR) for African languages. Congratulations, Sukairaj!

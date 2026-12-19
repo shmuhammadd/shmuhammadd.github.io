@@ -7,4 +7,4 @@ categories: [news]
 tags: [Visit, Howard University]
 ---
 
-✈️ I will be visiting [Howard University](https://howard.edu), USA as a visiting researcher from August 22 to August 30, 2026.
+I will be visiting [Howard University](https://howard.edu), USA as a visiting researcher from August 22 to August 30, 2026.

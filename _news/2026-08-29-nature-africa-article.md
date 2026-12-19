@@ -7,4 +7,4 @@ categories: [news]
 tags: [Publication, Nature Africa, AI]
 ---
 
-📰 Our article, [“The hardest part of AI is not the algorithm”](https://www.nature.com/articles/d44148-026-00250-5), has been published in **Nature Africa**.
+Our article, [“The hardest part of AI is not the algorithm”](https://www.nature.com/articles/d44148-026-00250-5), has been published in **Nature Africa**.
