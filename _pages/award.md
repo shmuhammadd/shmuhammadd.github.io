@@ -104,7 +104,6 @@ Over the years, my research and community contributions have received recognitio
 ---
 
 ## Fellowships & Scholarships
-- **2026** – Top 40 Under 40 African AI Achievers, ranked #8, Society for AI Advancement  
 - **2026** – U.S.–Africa Frontiers Fellowship, U.S. National Academy of Sciences (National Academies of Sciences, Engineering, and Medicine)  
 - **2024** – Google DeepMind Academic Fellow, Imperial College London, UK  
 - **2022** – Faculty of Science PhD Scholarship, University of Porto *(€52,000)*  
