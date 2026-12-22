@@ -19,50 +19,6 @@ selected_papers: false
 social: false
 ---
 
-{% comment %} Hiring banner hidden; remove the comment tags to show it again.
-<div class="hiring-banner">
-  <span class="hiring-badge">Hiring</span>
-  <span class="hiring-text">I am hiring <strong>4 postdocs in LLM alignment</strong> at Imperial College London. <a href="{{ '/hiring/' | relative_url }}">See the areas and how to apply</a>.</span>
-</div>
-
-<style>
-.hiring-banner {
-  display: flex;
-  align-items: center;
-  gap: 0.8rem;
-  flex-wrap: wrap;
-  border: 1px solid var(--global-theme-color);
-  border-left: 4px solid var(--global-theme-color);
-  border-radius: 8px;
-  padding: 0.8rem 1rem;
-  margin: 0 0 1.6rem;
-  background: var(--global-card-bg-color);
-}
-
-.hiring-badge {
-  flex-shrink: 0;
-  font-size: 0.75rem;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: #ffffff;
-  background: var(--global-theme-color);
-  border-radius: 999px;
-  padding: 0.25rem 0.7rem;
-}
-
-.hiring-text {
-  font-size: 0.97rem;
-  line-height: 1.5;
-  color: var(--global-text-color);
-}
-
-.hiring-text a {
-  color: var(--global-theme-color);
-  font-weight: 600;
-}
-</style>
-{% endcomment %}
 
 I am a Google DeepMind Academic Fellow, [Royal Society Career Development Fellow](https://royalsociety.org/news/2026/09/royal-society-announces-third-cohort-of-career-development-fellowships/) and [AI2050 Fellow](https://ai2050.schmidtsciences.org/fellows/) at Imperial College London. I serve as a Senior Lecturer (Assistant Professor) at the Faculty of Computing, Bayero University, Kano, Nigeria, and as a Visiting Professor at the African Institute of Mathematical Sciences in Cameroon and South Africa, as well as at York St John University.
 
