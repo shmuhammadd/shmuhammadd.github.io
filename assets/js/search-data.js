@@ -16,19 +16,19 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/publications/";
           },
+        },{id: "nav-group",
+          title: "Group",
+          description: "PhD students, MSc students, interns and collaborators.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/group/";
+          },
         },{id: "nav-awards-amp-recognitions",
           title: "Awards &amp; Recognitions",
           description: "",
           section: "Navigation",
           handler: () => {
             window.location.href = "/Awards%20&%20Recognitions/";
-          },
-        },{id: "nav-teaching-amp-supervision",
-          title: "Teaching &amp; Supervision",
-          description: "Courses taught and student supervision.",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/teaching/";
           },
         },{id: "nav-gallery",
           title: "Gallery",
