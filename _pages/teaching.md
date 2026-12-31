@@ -3,7 +3,7 @@ layout: page
 permalink: /teaching/
 title: Teaching & Supervision
 description: Courses taught and student supervision.
-nav: true
+nav: false
 nav_order: 5
 ---
 
@@ -92,35 +92,7 @@ I supervise and mentor students at all levels, from undergraduate projects to Ph
 
 I contribute to strengthening research capacity across Africa through [Arewa Data Science Academy](https://arewadatascience.github.io/) and [HausaNLP](https://hausanlp.github.io/), which I co-founded, where I mentor early-career researchers and nurture collaborative research communities. I am also an active member and mentor in the [MasakhaneNLP](https://www.masakhane.io/) community.
 
-**Current Supervision:**
-- 4 PhD Students
-- 2 MSc Students  
-- 40+ Research Interns
-
----
-
-### PhD Students
-
-**Hafiz Imam** — *Bayero University Kano* · Co-supervisor  
-Automatic Speech Recognition for African Languages
-
-**Murja Gadanya** — *Bayero University Kano* · Co-supervisor  
-Emotion Recognition in Low-Resource Languages
-
-**Saminu Aliyu** — *Modibbo Adama University of Technology* · Co-supervisor  
-Hate Speech Detection in Low-Resource Languages
-
-**Musa Adam** — *Bayero University Kano* · Co-supervisor  
-LLM Adaptation for African Languages
-
----
-
-### MSc Students
-
-I have supervised and mentored over **40 MSc students** across Africa. Below are selected examples.
-
-**Maryam Usman** — *Bayero University Kano* · Supervisor  
-Sentiment Analysis for Hausa Social Media Texts
+The [group page](/group/) lists my current PhD students, MSc students, interns and collaborators.
 
 ---
 

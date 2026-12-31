@@ -177,6 +177,17 @@ I am deeply passionate about diversity and inclusion. To further this cause, I c
 <p class="awards-more"><a href="/Awards & Recognitions/">View all awards and recognitions &rarr;</a></p>
 
 <style>
+/* Home page only: long lists scroll inside a fixed-height box */
+.news .table-responsive,
+.awards-list {
+  max-height: 22rem;
+  overflow-y: auto;
+  padding-right: 0.5rem;
+  border-bottom: 1px solid var(--global-divider-color);
+  scrollbar-width: thin;
+  scrollbar-color: var(--global-text-color-light) transparent;
+}
+.news .table-responsive { max-height: 38rem; margin-bottom: 1.5rem; }
 .awards-list {
   list-style: none;
   margin: 1.5rem 0 0;
@@ -251,10 +262,8 @@ I am deeply passionate about diversity and inclusion. To further this cause, I c
 <h2>Recent news</h2>
 {% include news.liquid %}
 
-<h2>Recent papers</h2>
-<p>A few recent and award-winning papers. See the <a href="{{ '/publications/' | relative_url }}">full list</a> for everything.</p>
-
-{% include selected_papers.liquid %}
+<h2>Publications</h2>
+<p>I publish at top conferences such as ACL, EMNLP, NAACL, ICLR and NeurIPS.</p>
 
 <p class="awards-more"><a href="{{ '/publications/' | relative_url }}">See all publications &rarr;</a></p>
 
