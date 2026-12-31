@@ -1,11 +1,11 @@
 ---
 layout: page
 permalink: /students/hafiz-imam/
-title: Hafiz Imam
+title: Sukairaj Hafiz Imam
 nav: false
 ---
 
-## Hafiz Imam
+## Sukairaj Hafiz Imam
 
 Bayero University Kano
 
@@ -15,4 +15,4 @@ Bayero University Kano
 
 ### Summary
 
-Hafiz's research focuses on building robust ASR systems for low-resource African languages, exploring data augmentation, transfer learning, and multilingual modeling approaches.
+Sukairaj's research focuses on building robust ASR systems for low-resource African languages, exploring data augmentation, transfer learning, and multilingual modeling approaches.

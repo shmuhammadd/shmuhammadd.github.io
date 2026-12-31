@@ -28,8 +28,8 @@ themes:
 sections:
   - title: PhD Students
     people:
-      - name: Hafiz Imam
-        photo:
+      - name: Sukairaj Hafiz Imam
+        photo: sukairaj-hafiz-imam.jpg
         affiliation: Bayero University Kano
         role: Co-supervisor
         topic: Automatic Speech Recognition for African Languages
