@@ -1,72 +1,151 @@
 # Venue badges shown next to publications.
 # Each key matches an `abbr = {...}` field in _bibliography/papers.bib.
 # `color` is the badge background; `url` (optional) links the badge.
+# `type` puts the venue in a group of the statistics at the top of the publications page:
+# conference, journal, findings, workshop, preprint or other.
 
 "ACL":
   url: https://aclanthology.org/venues/acl/
   color: "#c0392b"
+  type: conference
 
 "EMNLP":
   url: https://aclanthology.org/venues/emnlp/
   color: "#2c3e50"
+  type: conference
 
 "NAACL":
   url: https://aclanthology.org/venues/naacl/
   color: "#2980b9"
+  type: conference
 
-"Findings":
-  url: https://aclanthology.org/
-  color: "#16a085"
-
-"SemEval":
-  url: https://aclanthology.org/venues/semeval/
-  color: "#8e44ad"
-
-"NeurIPS":
-  url: https://neurips.cc/
-  color: "#34495e"
+"AACL":
+  url: https://aclanthology.org/venues/aacl/
+  color: "#00838f"
+  type: conference
 
 "LREC":
   url: https://aclanthology.org/venues/lrec/
   color: "#d35400"
+  type: conference
 
-"WMT":
-  url: https://aclanthology.org/venues/wmt/
-  color: "#27ae60"
-
-"WOAH":
-  url: https://aclanthology.org/venues/woah/
-  color: "#7f8c8d"
-
-"TACL":
-  url: https://aclanthology.org/venues/tacl/
-  color: "#1f6f8b"
+"NeurIPS":
+  url: https://neurips.cc/
+  color: "#34495e"
+  type: conference
 
 "FAccT":
   url: https://facctconference.org/
   color: "#6c5ce7"
+  type: conference
 
-"AfricaNLP":
-  color: "#1abc9c"
+"Interspeech":
+  url: https://www.isca-archive.org/
+  color: "#3949ab"
+  type: conference
+
+"IJCNN":
+  color: "#5d4037"
+  type: conference
 
 "ECIR":
   color: "#9b59b6"
+  type: conference
 
 "EPIA":
   color: "#e67e22"
+  type: conference
 
-"SN CS":
-  color: "#95a5a6"
+"IEEE":
+  color: "#00629b"
+  type: conference
 
 "OcRI":
   color: "#95a5a6"
+  type: conference
 
-"Chapter":
+"TACL":
+  url: https://aclanthology.org/venues/tacl/
+  color: "#1f6f8b"
+  type: journal
+
+"CSUR":
+  url: https://dl.acm.org/journal/csur
+  color: "#0d47a1"
+  type: journal
+
+"Mathematics":
+  color: "#546e7a"
+  type: journal
+
+"SNCS":
+  color: "#95a5a6"
+  type: journal
+
+"UPJE":
+  color: "#795548"
+  type: journal
+
+"Findings":
+  url: https://aclanthology.org/
+  color: "#16a085"
+  type: findings
+
+"SemEval":
+  url: https://aclanthology.org/venues/semeval/
+  color: "#8e44ad"
+  type: workshop
+
+"AfricaNLP":
+  color: "#1abc9c"
+  type: workshop
+
+"WMT":
+  url: https://aclanthology.org/venues/wmt/
+  color: "#27ae60"
+  type: workshop
+
+"WOAH":
+  url: https://aclanthology.org/venues/woah/
   color: "#7f8c8d"
+  type: workshop
+
+"WiNLP":
+  url: https://aclanthology.org/venues/winlp/
+  color: "#ad1457"
+  type: workshop
+
+"SIGUL":
+  url: https://aclanthology.org/venues/sigul/
+  color: "#558b2f"
+  type: workshop
+
+"LoResLM":
+  url: https://aclanthology.org/venues/loreslm/
+  color: "#6d4c41"
+  type: workshop
 
 "arXiv":
   url: https://arxiv.org/
   color: "#b31b1b"
+  type: preprint
+
+"Preprint":
+  color: "#95a5a6"
+  type: preprint
+
+"Chapter":
+  color: "#7f8c8d"
+  type: other
+
+"Thesis":
+  color: "#7f8c8d"
+  type: other
+
+"Nature":
+  color: "#c62828"
+  type: other
 
 "Misc":
   color: "#95a5a6"
+  type: other

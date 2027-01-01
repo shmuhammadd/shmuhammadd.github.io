@@ -10,6 +10,8 @@ An up-to-date list is available on Google [Scholar](https://scholar.google.com/c
 
 <!-- _pages/publications.md -->
 
+{% include pub_stats.liquid %}
+
 <!-- Bibsearch Feature -->
 
 {% include bib_search.liquid %}

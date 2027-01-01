@@ -1,0 +1,52 @@
+{% comment %}
+  Publication statistics, counted at build time from _bibliography/papers.bib.
+  Each venue's group comes from `type` in _data/venues.yml.
+{% endcomment %}
+{% capture total %}{% bibliography_count %}{% endcapture %}
+{% assign groups = 'conference|Conference papers,journal|Journal articles,findings|Findings papers,workshop|Workshop and shared-task papers,preprint|Preprints' | split: ',' %}
+{% assign tiles = '' %}
+{% assign rows = '' %}
+{% for g in groups %}
+  {% assign gp = g | split: '|' %}
+  {% assign sum = 0 %}
+  {% assign chips = '' %}
+  {% for v in site.data.venues %}
+    {% if v[1].type == gp[0] %}
+      {% assign venue = v[0] %}
+      {% capture n %}{% bibliography_count -q @*[abbr={{venue}}] %}{% endcapture %}
+      {% assign n = n | strip | plus: 0 %}
+      {% if n > 0 %}
+        {% assign sum = sum | plus: n %}
+        {% capture chips %}{{ chips }}<span class="pub-chip"><span class="pub-chip-name" style="background-color: {{ v[1].color }}">{{ venue }}</span><span class="pub-chip-n">{{ n }}</span></span>{% endcapture %}
+      {% endif %}
+    {% endif %}
+  {% endfor %}
+  {% capture tiles %}{{ tiles }}<div class="pub-tile"><div class="pub-tile-n">{{ sum }}</div><div class="pub-tile-label">{{ gp[1] }}</div></div>{% endcapture %}
+  {% if gp[0] != 'findings' and gp[0] != 'preprint' %}
+    {% capture rows %}{{ rows }}<div class="pub-row"><div class="pub-row-label">{{ gp[1] }}</div><div class="pub-chips">{{ chips }}</div></div>{% endcapture %}
+  {% endif %}
+{% endfor %}
+
+<section class="pub-stats" aria-label="Publication statistics">
+  <div class="pub-tiles">
+    <div class="pub-tile pub-tile-total"><div class="pub-tile-n">{{ total | strip }}</div><div class="pub-tile-label">Publications</div></div>
+    {{ tiles }}
+  </div>
+  {{ rows }}
+</section>
+
+<style>
+  .pub-stats { margin: 1.5rem 0 2.5rem; }
+  .pub-tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 0.75rem; margin-bottom: 1.5rem; }
+  .pub-tile { background: var(--global-card-bg-color); border: 1px solid var(--global-divider-color); border-radius: 10px; padding: 0.9rem 1rem; }
+  .pub-tile-n { font-size: 2rem; font-weight: 600; line-height: 1.1; color: var(--global-theme-color); }
+  .pub-tile-label { font-size: 0.8rem; color: var(--global-text-color-light); margin-top: 0.25rem; }
+  .pub-tile-total { background: var(--global-theme-color); border-color: var(--global-theme-color); }
+  .pub-tile-total .pub-tile-n, .pub-tile-total .pub-tile-label { color: #fff; }
+  .pub-row { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.5rem 1rem; padding: 0.6rem 0; border-top: 1px solid var(--global-divider-color); }
+  .pub-row-label { flex: 0 0 13rem; font-size: 0.85rem; font-weight: 600; color: var(--global-text-color); }
+  .pub-chips { flex: 1 1 18rem; display: flex; flex-wrap: wrap; gap: 0.4rem; }
+  .pub-chip { display: inline-flex; font-size: 0.78rem; border-radius: 6px; overflow: hidden; border: 1px solid var(--global-divider-color); }
+  .pub-chip-name { color: #fff; padding: 0.15rem 0.5rem; font-weight: 600; }
+  .pub-chip-n { padding: 0.15rem 0.5rem; color: var(--global-text-color); background: var(--global-card-bg-color); }
+</style>

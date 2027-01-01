@@ -1,0 +1,1 @@
+# Papers the weekly update must not add: one arXiv id (2612.12345) or ACL Anthology id (2026.acl-long.1) per line.

@@ -1,0 +1,31 @@
+name: Update publications
+
+on:
+  schedule:
+    - cron: "0 6 * * 1" # Mondays, 06:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Look for new papers on the ACL Anthology and arXiv
+        run: python3 bin/update_publications.py > "$RUNNER_TEMP/summary.md"
+      - name: Open or refresh the pull request
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cat "$RUNNER_TEMP/summary.md"
+          if git diff --quiet; then echo "Nothing new."; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -B update-publications
+          git commit -qam "Publications: add new papers"
+          git push -f origin update-publications
+          gh pr create --base main --head update-publications --title "New papers for the publication list" --body-file "$RUNNER_TEMP/summary.md" \
+            || gh pr edit update-publications --body-file "$RUNNER_TEMP/summary.md"
