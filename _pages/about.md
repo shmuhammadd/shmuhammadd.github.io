@@ -54,6 +54,12 @@ I am deeply passionate about diversity and inclusion. To further this cause, I c
   </div>
 </div>
 
+<div class="interests-map">
+  <h3 class="interest-title">How my papers connect these areas</h3>
+  <p class="interest-desc">Each circle is a research area, sized by the number of my papers in it. A line joins two areas that share papers, and a thicker line means more shared papers. Click an area to see its papers.</p>
+  {% include pub_topics.liquid %}
+</div>
+
 <style>
 .interests-grid {
   display: grid;
@@ -61,6 +67,12 @@ I am deeply passionate about diversity and inclusion. To further this cause, I c
   column-gap: 2.5rem;
   row-gap: 1.6rem;
   margin: 1.5rem 0 0.5rem;
+}
+
+.interests-map {
+  margin: 2rem 0 0.5rem;
+  padding-top: 0.9rem;
+  border-top: 2px solid var(--global-text-color);
 }
 
 .interest-item {

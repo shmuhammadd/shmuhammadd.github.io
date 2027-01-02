@@ -37,12 +37,11 @@
   {{ rows }}
   <div class="pub-topics-wrap">
     <h2 class="pub-topics-title">Research areas</h2>
-    <p class="pub-hint">Each circle is an ACL research area, sized by the number of papers in it. A line joins two areas that share papers; a thicker line means more shared papers. Hover over an area to see its links.</p>
-    <svg id="pub-topics" role="group" aria-label="Network of research areas"></svg>
+    <p class="pub-hint">Each circle is a research area, sized by the number of papers in it. A line joins two areas that share papers; a thicker line means more shared papers.</p>
+    {% include pub_topics.liquid %}
   </div>
   <p class="pub-hint" id="pub-filter-status" aria-live="polite">Click a number, a venue or a research area to show only those papers.</p>
 </section>
-<script src="{{ '/assets/js/pub-topics.js' | relative_url | bust_file_cache }}"></script>
 
 {% comment %} Venue filter: hides entries whose badge is not in the clicked tile's or chip's venue list. {% endcomment %}
 <script>
@@ -90,16 +89,6 @@
   .pub-stats button[aria-pressed="true"] { box-shadow: 0 0 0 2px var(--global-theme-color); }
   .pub-topics-wrap { border-top: 1px solid var(--global-divider-color); margin-top: 0.6rem; padding-top: 1.2rem; }
   .pub-topics-title { font-size: 1.1rem; font-weight: 600; margin: 0 0 0.3rem; }
-  #pub-topics { width: 100%; height: auto; display: block; margin-top: 0.5rem; }
-  .pub-edge { fill: none; stroke: var(--global-text-color-light); transition: opacity 0.15s; }
-  .pub-node { cursor: pointer; outline: none; transition: opacity 0.15s; }
-  .pub-node circle { fill: var(--global-theme-color); stroke: var(--global-bg-color); stroke-width: 2; }
-  .pub-node text { font-size: 13px; fill: var(--global-text-color); }
-  .pub-node.pub-on circle, .pub-node:focus-visible circle { stroke: var(--global-text-color); stroke-width: 3; }
-  .pub-node.pub-on text { font-weight: 700; }
-  .pub-dim .pub-edge:not(.pub-hot) { opacity: 0.04 !important; }
-  .pub-dim .pub-edge.pub-hot { opacity: 0.85 !important; stroke: var(--global-theme-color); }
-  .pub-dim .pub-node:not(.pub-hot) { opacity: 0.3; }
   .pub-hint { font-size: 0.8rem; color: var(--global-text-color-light); margin: 0.75rem 0 0; }
   .pub-tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 0.75rem; margin-bottom: 1.5rem; }
   .pub-tile { background: var(--global-card-bg-color); border: 1px solid var(--global-divider-color); border-radius: 10px; padding: 0.9rem 1rem; }

@@ -1,0 +1,16 @@
+{% comment %} Research-area network, drawn by assets/js/pub-topics.js from the paper titles. {% endcomment %}
+<svg id="pub-topics" role="group" aria-label="Network of research areas" data-src="{{ '/publications/' | relative_url }}"></svg>
+<script src="{{ '/assets/js/pub-topics.js' | relative_url | bust_file_cache }}"></script>
+<style>
+  #pub-topics { width: 100%; height: auto; display: block; margin-top: 0.5rem; }
+  .pub-edge { fill: none; stroke: var(--global-text-color-light); transition: opacity 0.15s; }
+  .pub-node { cursor: pointer; outline: none; transition: opacity 0.15s; }
+  .pub-node circle { stroke: var(--global-bg-color); stroke-width: 2; }
+  .pub-node text { font-size: 13px; fill: var(--global-text-color); }
+  .pub-node text.pub-node-n { font-size: 12px; font-weight: 700; fill: #fff; pointer-events: none; }
+  .pub-node.pub-on circle, .pub-node:focus-visible circle { stroke: var(--global-text-color); stroke-width: 3; }
+  .pub-node.pub-on text:not(.pub-node-n) { font-weight: 700; }
+  .pub-dim .pub-edge:not(.pub-hot) { opacity: 0.04 !important; }
+  .pub-dim .pub-edge.pub-hot { opacity: 0.85 !important; stroke: var(--pub-hot); }
+  .pub-dim .pub-node:not(.pub-hot) { opacity: 0.3; }
+</style>
